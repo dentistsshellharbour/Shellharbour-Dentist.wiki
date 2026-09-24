@@ -1,5 +1,7 @@
 Dental problems can affect the strength, appearance and everyday function of teeth. In some cases, [crowns and bridges](https://shellharbourdentist.com.au/crowns-and-bridges/) may be considered to restore damaged teeth or replace missing ones. Understanding when this type of dental treatment may be suitable can help readers recognise potential concerns and discuss appropriate options with a dental professional.
 
+![crowns and bridges](https://i.ibb.co/3586sV1m/crowns-and-bridges-2.png)
+
 ## A Tooth Has Significant Damage
 
 A badly damaged tooth may struggle to withstand normal biting and chewing. Damage can occur because of decay, an accident, wear or other dental problems. When a substantial part of the natural tooth is affected, a regular filling may not provide enough support.
